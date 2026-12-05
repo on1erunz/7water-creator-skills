@@ -76,6 +76,8 @@ For a long title, keep the exact wording and order in the main headline; break i
 ## Visual Style
 
 Choose one style lane. The creator's own cover style or current request takes priority over these presets:
+
+If the user requests editorial collage typography or provides a matching reference, apply the collage treatment to the lettering and its immediate backing: combine printed type with cut paper or newsprint, subtle misregistration and photocopy texture, with restrained hand-drawn marks. Keep the selected subject, palette, composition and exact wording; maintain thumbnail legibility. Do not import unrelated objects or the entire reference scene. This is an optional treatment, not a default for every creator.
 - `Black Orange Figure`: default for named-figure commentary covers; famous face, black/white grading, orange border, cream headline, orange emphasis, dense full-frame typography.
 - `Black Gold Authority`: institutions, labor, hierarchy, 学历, 身份, status anxiety.
 - `Orange Heat Hustle`: money, self-media, business, internet survival.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Podcast Prep"
+  short_description: "把议题展开成可录制的播客讨论地图"
+  default_prompt: "使用 $podcast-prep，把我的议题整理成半结构化播客准备卡，含时间分段、追问、材料提示和卡壳救援。"

@@ -1,6 +1,6 @@
 ---
 name: writing-doctor
-description: 诊断和修改已有的中文创作者草稿，保留作者判断与语气。用户要检查标题、开头、正文的承诺是否一致，修复理解跳步、证据缺口或口播问题时使用；只有模糊选题、尚无草稿时使用 topic-to-outline。
+description: 诊断和修改已有的中文创作者草稿，保留作者判断与语气。用于检查标题与正文、论证顺序、证据和口播，也可按已完成视频的 SRT 制作目录或检查表达；尚无草稿的选题使用 topic-to-outline。
 ---
 
 # Writing Doctor
@@ -128,6 +128,10 @@ Windows/PowerShell 下不要用管道传中文给脚本，管道可能把中文�
 7. 用最小手术解决真问题。
 8. 只有在必要时才重做开头或结尾，不要因为几句粗糙就把整篇重写。
 9. 最后先跑 `Hard Language Gates`，再跑 `Final Self-Check`，静默修正不合格项。
+
+## 可选工作流
+
+用户明确要求调整论述顺序，或提供已完成视频的 SRT 并要求目录或表达检查时，读取 [可选工作流](references/optional-workflows.md) 对应部分；不把这些处理强加给普通修稿。
 
 ## Sectioned Draft Rule
 
