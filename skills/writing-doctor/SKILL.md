@@ -28,7 +28,7 @@ description: 诊断原稿、逐段保真调序、轻修、补证据或深度共�
 
 默认交付控制在 10000 字以内，除非用户明确要求更长或拆分交付。
 
-改稿前先读 [references/channel-profile.md](references/channel-profile.md)，确认本轮作者的领域、理论立场、受众、语气和固定表达。已有 `7wc` 创作者底稿时沿用；没有时只问影响这篇稿子的缺项。模板里的字段不能替作者回答。
+改稿前先读 [references/channel-profile.md](references/channel-profile.md)，确认本轮作者的领域、理论立场、受众、语气和固定表达。已有 创作者底稿时沿用；没有时只问影响这篇稿子的缺项。模板里的字段不能替作者回答。
 
 ## Hard Language Gates
 

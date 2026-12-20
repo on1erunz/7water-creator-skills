@@ -48,7 +48,7 @@ Account-positioning rule for secondary text:
 - when the user has an obvious channel positioning, secondary text should not stop at repeating the topic in flatter words
 - prefer extracting a reusable channel lens, series label, or diagnostic frame for the tag / subtitle / bottom verdict
 - good secondary text often sounds like a column name, worldview lens, or method label rather than a plain restatement
-- derive the channel lens from the creator's `7wc` brief or this request; if unavailable, keep supporting text close to the explicit title rather than inventing a worldview
+- derive the channel lens from the creator's brief or this request; if unavailable, keep supporting text close to the explicit title rather than inventing a worldview
 - if both are available, combine them in this order:
   1. main headline = exact title
   2. tag / subtitle = channel-positioning lens
