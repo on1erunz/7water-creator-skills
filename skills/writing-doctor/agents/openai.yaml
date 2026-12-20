@@ -1,4 +1,4 @@
 interface:
   display_name: "Writing Doctor"
   short_description: "诊断原稿、逐段保真调序、轻修、补证据或深度共创"
-  default_prompt: "使用 $writing-doctor，先只诊断我的原稿，指出最影响理解的地方，不改正文。"
+  default_prompt: "使用 $writing-doctor，先检查频道配置，首次使用先问我偏好，配置完成后再继续。先只诊断我的原稿，指出最影响理解的地方，不改正文。"

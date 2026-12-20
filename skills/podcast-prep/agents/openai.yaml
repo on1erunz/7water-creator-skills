@@ -1,4 +1,4 @@
 interface:
   display_name: "Podcast Prep"
   short_description: "通过反向采访挖掘亲历，整理播客提词卡和讨论地图"
-  default_prompt: "使用 $podcast-prep，先采访我，每次只问一个问题，等我说完再整理录制卡。"
+  default_prompt: "使用 $podcast-prep，先检查频道配置，首次使用先问我偏好，配置完成后再继续。先采访我，每次只问一个问题，等我说完再整理录制卡。"

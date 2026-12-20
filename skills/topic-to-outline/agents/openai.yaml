@@ -1,4 +1,4 @@
 interface:
   display_name: "Topic to Outline"
   short_description: "选题陪练、查证与搭结构，按需展开研究简报"
-  default_prompt: "使用 $topic-to-outline，帮我想清这个观点，先找最有力的反例和需要验证的前提。"
+  default_prompt: "使用 $topic-to-outline，先检查频道配置，首次使用先问我偏好，配置完成后再继续。帮我想清这个观点，先找最有力的反例和需要验证的前提。"
