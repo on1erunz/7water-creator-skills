@@ -1,4 +1,4 @@
 interface:
   display_name: "Cover Maker"
-  short_description: "用真实图片制作保留原标题的中文内容封面"
-  default_prompt: "使用 $cover-maker，用我提供的图片和原标题制作中文内容封面。"
+  short_description: "制作照片、概念意象、纯文字或拼贴封面，检查标题与缩略图"
+  default_prompt: "使用 $cover-maker，按我的标题和素材选择合适的封面形式，保留标题原文并制作成品。"

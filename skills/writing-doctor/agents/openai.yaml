@@ -1,4 +1,4 @@
 interface:
   display_name: "Writing Doctor"
-  short_description: "保留作者声音，诊断和修改中文内容草稿"
-  default_prompt: "使用 $writing-doctor 诊断这篇草稿，并在保留我的判断和语气的前提下修改最关键的问题。"
+  short_description: "诊断原稿、逐段保真调序、轻修、补证据或深度共创"
+  default_prompt: "使用 $writing-doctor，先只诊断我的原稿，指出最影响理解的地方，不改正文。"
